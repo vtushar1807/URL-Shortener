@@ -1,0 +1,38 @@
+ .output{
+            margin-top: 20px;
+        }
+        table,tr,td, th{
+            border: 1px solid black;
+            border-collapse: collapse;
+            text-align: center;
+            padding: 5px;
+        }
+        .redirect{
+            color:red;
+        }
+        h3{
+            text-align: left;
+            color:navy;
+        }
+        body{
+            background-color: antiquewhite;
+        }
+        h1{
+            color:darkred
+        }
+
+        button{
+            background-color: green;
+            color: white;
+            padding: 4px;
+            border-radius: 10px;
+            outline: none;
+        }
+        button:hover{
+            box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+            cursor: pointer;
+        }
+        .short{
+            color:green;
+            padding: 5px;
+        }

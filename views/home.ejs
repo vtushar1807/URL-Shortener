@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/style.css">
+    <title>URL Shortner</title>
+    
+</head>
+<body>
+
+    <div>
+        <form action="/url" method="POST">
+    <h1>URL Shortner</h1>
+
+    <label for="urlId">Enter URL</label>
+    <input type="text" id="urlId" name="url" placeholder="https://example.com">
+
+    <button type="submit">Generate Short URL</button>
+    </form>
+    </div>
+
+
+<div>
+<h3>URL Generated:</h3>
+    <% if(locals.urls) { %>
+    
+        <table >
+            <thead>
+            <th>Sr. No</th>
+            <th>Redirect URL</th>
+            <th>Short URL</th>
+            <th>Total Clicks</th>
+            </thead>
+
+            <tbody>
+                <% urls.forEach((item, index) => {%>
+                
+                <tr>
+                    <td><%= index+1 %></td>
+                    <td class="redirect"><%= item.redirectURL %></td>
+                    <td class="short"><%= item.shortId %></td>
+                    <td><%= item.visitedHistory.length %></td>
+                </tr>
+                
+                <%}) %>
+            </tbody>
+
+        </table>
+    
+    
+    <%}%>
+
+
+</div>
+    
+</body>
+</html>
