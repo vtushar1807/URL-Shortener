@@ -1,3 +1,4 @@
+require("dotenv").config();
 const express = require("express");
 const app = express();
 const {connectMongoDB} = require("./connection")
@@ -16,7 +17,8 @@ app.use(express.static(path.resolve('./public')));
 
 
 //Connection
-connectMongoDB('mongodb://127.0.0.1:27017/url-shortner-practice')
+// connectMongoDB('mongodb://127.0.0.1:27017/url-shortner-practice')
+connectMongoDB(`${process.env.MONGO_URL}/url-shortner-practice`)
    .then(() => console.log("MongoDB Connected"))
    .catch((err) => console.log("MongoDB not Connected"));
 
